@@ -8,6 +8,16 @@ import * as http from "http";
 // Corrected, deduplicated seed tracks — most recent post per thread
 const SEED_TRACKS: InsertTrack[] = [
   {
+    songTitle: "In-sen",
+    artistName: "barabajagal",
+    forumMember: "barabajagal",
+    mediaUrl: "https://soundcloud.com/barabajagal74/in-sen",
+    mediaType: "soundcloud",
+    threadUrl: "https://forum.loopypro.com/discussion/70487/in-sen",
+    embedCode: "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/barabajagal74/in-sen&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false",
+    fetchedAt: "2026-11-28T14:57:35+00:00",
+  },
+  {
     songTitle: "Dancing with Wolves",
     artistName: "bo_randommachines",
     forumMember: "bo_randommachines",
@@ -518,16 +528,6 @@ const SEED_TRACKS: InsertTrack[] = [
     fetchedAt: "2026-10-24T20:51:58+00:00",
   },
   {
-    songTitle: "Down Deep (Intimate Cello, Noire, Continua)",
-    artistName: "DavidEnglish",
-    forumMember: "DavidEnglish",
-    mediaUrl: "https://www.youtube.com/watch?v=qKmSfiS-lfI",
-    mediaType: "youtube",
-    threadUrl: "https://forum.loopypro.com/discussion/70018/down-deep-intimate-cello-noire-continua",
-    embedCode: "https://www.youtube.com/embed/qKmSfiS-lfI",
-    fetchedAt: "2026-10-24T17:27:44+00:00",
-  },
-  {
     songTitle: "\"Enigma\" + \"African breeze\" (Cinematic Synth)",
     artistName: "dakti",
     forumMember: "dakti",
@@ -586,6 +586,16 @@ const SEED_TRACKS: InsertTrack[] = [
     threadUrl: "https://forum.loopypro.com/discussion/67430/november-update-lukesleepwalker-s-2026-resolution-a-track-a-month",
     embedCode: "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/lukesleepwalker-1/october-wav&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false",
     fetchedAt: "2026-01-28T15:18:52+00:00",
+  },
+  {
+    songTitle: "The Offices of Dr. Rabbitfoot",
+    artistName: "Drrabbitfoot",
+    forumMember: "Drrabbitfoot",
+    mediaUrl: "https://on.soundcloud.com/nnYVsxGZSbE8cd8OQN",
+    mediaType: "soundcloud",
+    threadUrl: "https://forum.loopypro.com/discussion/67232/the-offices-of-dr-rabbitfoot",
+    embedCode: "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fdrrabbitfoot%2Fgreen-ham-eggs%3Fref%3Dclipboard%26p%3Di%26c%3D1%26si%3DF8551C902A524B2C8723FB45742743FA%26utm_source%3Dclipboard%26utm_medium%3Dtext%26utm_campaign%3Dsocial_sharing&color=ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false",
+    fetchedAt: "2026-01-08T13:57:28+00:00",
   },
   {
     songTitle: "Point of No Return - Music",
